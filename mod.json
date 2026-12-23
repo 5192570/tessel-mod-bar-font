@@ -1,7 +1,7 @@
 {
   "id": "bar-font",
   "name": "Bar font",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Sets the font of the clock, date, song title, weather and Caps Lock mark on the bar, which Tessel fixes to Noto Sans.",
   "author": "5192570",
   "repository": "https://github.com/5192570/bar-font",
@@ -11,6 +11,7 @@
   "tessel": [
     "0.1.0-53"
   ],
+  "tessel_mods": "0.1.0",
   "settings": {
     "follow": {"type": "switch", "label": "Follow the interface font", "default": false},
     "font": {"type": "font", "label": "Font", "default": "Noto Sans", "unless": "follow"}

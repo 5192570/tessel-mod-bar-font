@@ -11,5 +11,5 @@ choose. Its options:
 The bar's icons keep their own fonts. Digits get equal width where the font has them, so the bar stays still while the
 clock runs. Of the fonts tried, only Comfortaa has none.
 
-Needs a tessel-mods that knows the setting type `font`. Tested with tessel-dock 0.1.0-53. Not made or endorsed by the
+Needs tessel-mods 0.1.0 or newer. Tested with tessel-dock 0.1.0-53. Not made or endorsed by the
 Tessel project.
