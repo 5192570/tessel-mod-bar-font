@@ -1,0 +1,9 @@
+/* Tessel fixes these texts to Noto Sans. Its icons use fonts of their own, and stay as they are. */
+.tessel-dock-clock-time,
+.tessel-dock-clock-date,
+.tessel-dock-media-song,
+.status-weather .tessel-dock-status-glyph,
+.status-capslock .tessel-dock-status-glyph { font-family: {{font}}; }
+
+/* Digits of equal width, where the font has them, and none moved closer (as in 11), so that the bar stays still while the clock runs. */
+.tessel-dock-clock-time { font-feature-settings: "tnum", "kern" 0; }
